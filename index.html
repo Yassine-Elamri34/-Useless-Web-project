@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Catch The Ball</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div id="homeScreen">
+
+<h1>Catch The Ball</h1>
+
+<p>Select Difficulty</p>
+
+<div class="levels">
+
+<button id="easy" onclick="chooseLevel(3,'easy')">Easy</button>
+<button id="medium" onclick="chooseLevel(5,'medium')">Medium</button>
+<button id="hard" onclick="chooseLevel(7,'hard')">Hard</button>
+
+</div>
+
+<br>
+
+<button id="startBtn" onclick="startLoading()">Start Game</button>
+
+</div>
+
+
+<div id="loadingScreen">
+
+<h2>Preparing Game...</h2>
+
+<div id="loadBox">
+<div id="loadBar"></div>
+</div>
+
+</div>
+
+<canvas id="gameCanvas"></canvas>
+
+<p id="controls">
+Use keyboard arrows ← → to move the paddle
+</p>
+
+<div id="gameOverScreen">
+
+<h1>GAME OVER</h1>
+
+<p>Do you want to try again?</p>
+
+<button onclick="restartGame()">Yes</button>
+<button onclick="restartSlow()">Yes (but slower)</button>
+
+<p class="extraText">
+Still trying? You are not giving up easily!
+</p>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
